@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+    <section class="formulario">
+        <h2>Cadastro de clientes</h2>
+        <form id="formCliente">
+            <label for="nome">Nome:</label>
+            <input id="nome" type="text" placeholder="Ex: Emanuel" required>
+
+            <label for="email">Email:</label>
+            <input id="email" type="email" placeholder="Ex: Usuario@gmail.com " required>
+
+
+            <button id="add" type="button">Cadastrar</button>
+        </form>
+    </section>
+
+    <section class="lista">
+        <h2>Clientes cadastrados</h2>
+        <ul id="listaClientes"></ul>
+    </section>
+</main>
+    <script src="scrypt.js"></script>
+</body>
+</html>
